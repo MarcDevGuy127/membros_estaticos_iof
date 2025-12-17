@@ -24,7 +24,7 @@ public class Program {
 		
 		CurrencyConverter.calcAmount(price, quantity);
 				
-		System.out.printf("Amount to be paid in reais = %.2f", CurrencyConverter.calcTax(price, quantity));
+		System.out.printf("Amount to be paid in reais = %.2f", CurrencyConverter.calcTotal(price, quantity));
 		
 		sc.close();
 	}
